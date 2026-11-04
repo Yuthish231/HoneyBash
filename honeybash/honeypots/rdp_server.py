@@ -168,8 +168,8 @@ class QRDPServer(BaseServer):
                                     _q_s.check_login(
                                         check_bytes(username),
                                         check_bytes(password),
-                                        ip=peer.host,
-                                        port=peer.port,
+                                        ip=peer[0],
+                                        port=peer[1],
                                     )
                                     break
                             else:
